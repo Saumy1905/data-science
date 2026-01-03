@@ -1,0 +1,5 @@
+Name,Age,Weight
+Amit,45,85.5
+Priya,28,62.0
+Raj,62,78.3
+Neha,35,58.7

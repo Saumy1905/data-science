@@ -1,0 +1,30 @@
+[
+    {
+        "id": "P001",
+        "name": "Amit",
+        "age": 45,
+        "bmi": 27.92,
+        "category": "Overweight"
+    },
+    {
+        "id": "P002",
+        "name": "Priya",
+        "age": 28,
+        "bmi": 22.77,
+        "category": "Normal"
+    },
+    {
+        "id": "P004",
+        "name": "Neha",
+        "age": 35,
+        "bmi": 20.31,
+        "category": "Normal"
+    },
+    {
+        "id": "P005",
+        "name": "Vikram",
+        "age": 40,
+        "bmi": 27.76,
+        "category": "Overweight"
+    }
+]

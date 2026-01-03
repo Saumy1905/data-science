@@ -1,0 +1,37 @@
+[
+    {
+        "id": "P001",
+        "name": "Amit",
+        "age": 45,
+        "gender": "Male",
+        "bmi": 27.9
+    },
+    {
+        "id": "P002",
+        "name": "Priya",
+        "age": 28,
+        "gender": "Female",
+        "bmi": 22.1
+    },
+    {
+        "id": "P003",
+        "name": "Raj",
+        "age": 62,
+        "gender": "Male",
+        "bmi": 29.4
+    },
+    {
+        "id": "P004",
+        "name": "Neha",
+        "age": 35,
+        "gender": "Female",
+        "bmi": 23.5
+    },
+    {
+        "id": "P005",
+        "name": "Vikram",
+        "age": 40,
+        "gender": "Male",
+        "bmi": 26.8
+    }
+]

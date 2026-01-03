@@ -1,0 +1,7 @@
+ID,Name,Age,Weight_kg,Height_m
+P001,Amit,45,85.5,1.75
+P002,Priya,28,62.0,1.65
+P003,Raj,62,abc,1.80
+P004,Neha,35,58.7,1.70
+P005,Vikram,40,95.0,1.85
+P006,Sara,25,55.0,

@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints (ignore everywhere)
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# VS Code / Jupyter virtual documents
+.virtual_documents/
+**/.virtual_documents/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# OS junk
+.DS_Store
+Thumbs.db

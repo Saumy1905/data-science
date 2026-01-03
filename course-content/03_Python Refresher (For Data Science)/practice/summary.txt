@@ -1,0 +1,3 @@
+Average Age: 42.5 years
+Total Patients: 4
+Processed successfully!
